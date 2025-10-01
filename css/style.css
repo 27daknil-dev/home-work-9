@@ -37,8 +37,27 @@ a:hover {
     padding-top: 80px;
     padding-bottom: 20px;
     background-color: var(--background-main);
-    position: sticky;
     top: 0;
+}
+
+.header__menu-toggle {
+    display: none;
+}
+
+input {
+    display: none;
+}
+
+input:checked~nav {
+    display: block;
+    /* position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+    z-index: 5;
+    width: 100%;
+    height: 100%;*/
 }
 
 .navigation__list {
@@ -201,4 +220,333 @@ a:hover {
     font-size: 13px;
     line-height: 1.64;
     padding-top: 20px;
+}
+
+@media screen and (max-width: 1160px) {
+    .container {
+        padding-left: calc(50vw - 450px);
+        padding-right: calc(50vw - 450px);
+    }
+
+    .header {
+        padding-top: 40px;
+    }
+
+    .navigation__link {
+        font-size: 20px;
+    }
+
+    .section-process__video {
+        min-height: 500px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .container {
+        padding-left: calc(50vw - 350px);
+        padding-right: calc(50vw - 350px);
+    }
+
+    .section-herro {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .section-about__title {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    .section-about__description {
+        margin-bottom: 50px;
+    }
+
+    .projects {
+        flex-wrap: wrap;
+        gap: 80px;
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .section-process__title {
+        font-size: 32px;
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    .section-process__description {
+        margin-bottom: 30px;
+    }
+
+    .section-process__video {
+        margin-bottom: 30px;
+        max-width: 800px;
+        min-height: 400px;
+    }
+
+    .footer {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .section-about__title {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    .section-about__description {
+        margin-bottom: 50px;
+    }
+
+    .projects {
+        flex-wrap: wrap;
+        gap: 80px;
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .section-process__title {
+        font-size: 32px;
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    .section-process__description {
+        margin-bottom: 30px;
+    }
+
+    .section-process__video {
+        margin-bottom: 30px;
+        max-width: 800px;
+        min-height: 400px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .container,
+    .wrapper {
+        padding-left: calc(50vw - 240px);
+        padding-right: calc(50vw - 240px);
+    }
+
+    .navigation__link {
+        font-size: 15px;
+    }
+
+    .navigation__item {
+        margin-right: 20px;
+    }
+
+    .section-herro__title {
+        font-size: 25px;
+    }
+
+    .section-herro__description {
+        font-size: small;
+    }
+
+    .section-herro__link {
+        font-size: smaller;
+    }
+
+    .section-about__title {
+        font-size: 20px;
+        margin-top: 60px;
+    }
+
+    .section-about__description {
+        font-size: small;
+    }
+
+    .section-process__title {
+        font-size: 20px;
+        margin-top: 60px;
+    }
+
+    .section-process__description {
+        font-size: small;
+    }
+
+    .play-button {
+        max-width: 50px;
+        max-height: 50px;
+    }
+
+    .section-process__video {
+        min-height: 300px;
+    }
+
+    .footer__desiner {
+        font-size: small;
+    }
+
+    .footer__copyright {
+        font-size: x-small;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .header {
+        padding-top: 20px;
+        padding-bottom: 10px;
+    }
+
+    .navigation__link {
+        font-size: 12px;
+    }
+
+    .section-herro {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .container,
+    .wrapper {
+        padding-left: calc(50vw - 190px);
+        padding-right: calc(50vw - 190px);
+    }
+
+    .section-herro {
+        padding-bottom: 15px;
+    }
+
+    .section-herro__title {
+        margin-bottom: 15px;
+        padding-top: 30px;
+    }
+
+    .section-herro__description {
+        margin-bottom: 30px;
+    }
+
+    .section-herro__link {
+        max-width: 100px;
+    }
+
+    .section-about__title {
+        margin-bottom: 30px;
+    }
+
+    .section-about__description {
+        margin-bottom: 30px;
+    }
+
+    .projects {
+        padding-top: 15px;
+        padding-bottom: 15px;
+        gap: 20px;
+    }
+
+    .section-process__title {
+        margin-bottom: 20px;
+    }
+
+    .section-process__description {
+        margin-bottom: 30px;
+    }
+
+    .section-process__video {
+        margin-top: 0;
+        margin-bottom: 30px;
+        max-width: 400px;
+        min-height: 200px;
+    }
+
+    .footer {
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+
+    .footer__copyright {
+        padding-top: 5px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .navigation__link {
+        font-size: 10px;
+    }
+
+    .container,
+    .wrapper {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .section-about__title {
+        margin-top: 50px;
+    }
+
+    .section-process__title {
+        margin-top: 50px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .header {
+        padding-bottom: 5px;
+    }
+
+    .navigation {
+        display: none;
+    }
+
+    .navigation__list {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-top: 30px;
+    }
+
+    .navigation__link {
+        font-size: medium;
+    }
+
+    .header__menu-toggle {
+        width: 30px;
+        height: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .header-menu__vector {
+        height: 2px;
+        background-color: black;
+        width: 100%;
+    }
+
+    .container,
+    .wrapper {
+        padding-top: 10px;
+        padding-left: calc(50vw - 170px);
+        padding-right: calc(50vw - 170px);
+    }
+
+    .section-about__title {
+        font-size: 20px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .section-about__description {
+        margin-bottom: 40px;
+    }
+
+    .section-process__title {
+        margin-top: 30px;
+        margin-bottom: 10px;
+    }
+
+    .section-process__description {
+        margin-bottom: 50px;
+    }
+
+    .section-process__video {
+        margin-bottom: 60px;
+    }
 }
