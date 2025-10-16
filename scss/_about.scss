@@ -1,0 +1,49 @@
+.section-about {
+    &__title {
+        font-size: 32px;
+        line-height: 1;
+        @include margin-vertical(112px, 50px);
+
+        @include responsive(1000px) {
+            margin-top: 50px;
+        }
+
+        @include responsive(600px) {
+            font-size: 20px;
+            margin-top: 60px;
+        }
+
+        @include responsive(450px) {
+            margin-bottom: 30px;
+        }
+
+        @include responsive(400px) {
+            margin-top: 50px;
+        }
+
+        @include responsive(380px) {
+            @include margin-vertical(30px, 30px);
+        }
+    }
+
+    &__description {
+        color: $color-main;
+        margin-bottom: 100px;
+
+        @include responsive(1000px) {
+            margin-bottom: 50px;
+        }
+
+        @include responsive(600px) {
+            font-size: small;
+        }
+
+        @include responsive(450px) {
+            margin-bottom: 30px;
+        }
+
+        @include responsive(380px) {
+            margin-bottom: 40px;
+        }
+    }
+}

@@ -1,0 +1,35 @@
+.footer {
+    @include color-style();
+    @include padding-vertical(50px, 50px);
+
+    @include responsive(1000px) {
+        @include padding-vertical(30px, 30px);
+    }
+
+    @include responsive(450px) {
+        @include padding-vertical(5px, 5px);
+    }
+
+    &__desiner {
+        font-size: 21px;
+        line-height: 1;
+
+        @include responsive(600px) {
+            font-size: small;
+        }
+    }
+
+    &__copyright {
+        font-size: 13px;
+        line-height: 1.64;
+        padding-top: 20px;
+
+        @include responsive(600px) {
+            font-size: x-small;
+        }
+
+        @include responsive(450px) {
+            padding-top: 5px;
+        }
+    }
+}

@@ -1,0 +1,56 @@
+body {
+    font-family: "Roboto", sans-serif;
+    line-height: 1.64;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 500;
+}
+
+a:hover {
+    transition-duration: $transition-duration;
+    font-weight: 500;
+}
+
+.container {
+    padding: 0 calc(50vw - 555px);
+
+    @include responsive(1160px) {
+        @include padding-horizontal(calc(50vw - 450px), calc(50vw - 450px));
+    }
+
+    @include responsive(1000px) {
+        @include padding-horizontal(calc(50vw - 350px), calc(50vw - 350px));
+    }
+}
+
+.wrapper {
+    text-align: center;
+    padding: 0 calc(50vw - 270px);
+    max-width: 540px;
+}
+
+.wrapper,
+.container {
+    @include responsive(600px) {
+        @include padding-horizontal(calc(50vw - 240px), calc(50vw - 240px));
+    }
+
+    @include responsive(450px) {
+        @include padding-horizontal(calc(50vw - 190px), calc(50vw - 190px));
+    }
+
+    @include responsive(400px) {
+        @include padding-horizontal(20px, 20px);
+    }
+
+    @include responsive(380px) {
+        padding-top: 10px;
+        @include padding-horizontal(calc(50vw - 170px), calc(50vw - 170px));
+    }
+}

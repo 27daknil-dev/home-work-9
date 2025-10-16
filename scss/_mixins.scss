@@ -1,0 +1,25 @@
+@mixin responsive($breakpoint) {
+    @media (max-width: $breakpoint) {
+        @content;
+    }
+}
+
+@mixin margin-vertical($margin-top, $margin-bottom) {
+    margin-top: $margin-top;
+    margin-bottom: $margin-bottom;
+}
+
+@mixin padding-horizontal($padding-left, $padding-right) {
+    padding-left: $padding-left;
+    padding-right: $padding-right;
+}
+
+@mixin padding-vertical($padding-top, $padding-bottom) {
+    padding-top: $padding-top;
+    padding-bottom: $padding-bottom;
+}
+
+@mixin color-style($bg-color: $accent-color, $color-text: $color-white) {
+    background-color: $bg-color;
+    color: $color-text;
+}

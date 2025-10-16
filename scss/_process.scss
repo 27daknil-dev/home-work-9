@@ -1,0 +1,105 @@
+.section-process {
+    &__title {
+        font-size: 32px;
+        @include margin-vertical(100px, 50px);
+
+        @include responsive(1000px) {
+            font-size: 32px;
+            @include margin-vertical(50px, 30px);
+        }
+
+        @include responsive(600px) {
+            font-size: 20px;
+            margin-top: 60px;
+        }
+
+        @include responsive(450px) {
+            margin-bottom: 20px;
+        }
+
+        @include responsive(400px) {
+            margin-top: 50px;
+        }
+
+        @include responsive(380px) {
+            @include margin-vertical(30px, 10px);
+        }
+    }
+
+
+    &__description {
+        color: $color-main;
+        margin-bottom: 57px;
+        max-width: 540px;
+
+        @include responsive(1000px) {
+            margin-bottom: 30px;
+        }
+
+        @include responsive(800px) {
+            margin-bottom: 30px;
+        }
+
+        @include responsive(600px) {
+            font-size: small;
+        }
+
+        @include responsive(450px) {
+            margin-bottom: 30px;
+        }
+
+        @include responsive(380px) {
+            margin-bottom: 50px;
+        }
+    }
+
+    &__video {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        @include margin-vertical(57px, 100px);
+        max-width: 1100px;
+        min-height: 600px;
+        background-image: url("../images/rectangle-5.jpg");
+
+        @include responsive(1160px) {
+            min-height: 500px;
+        }
+
+        @include responsive(1000px) {
+            margin-bottom: 30px;
+            max-width: 800px;
+            min-height: 400px;
+        }
+
+        @include responsive(800px) {
+            margin-bottom: 30px;
+            max-width: 800px;
+            min-height: 400px;
+        }
+
+        @include responsive(600px) {
+            min-height: 300px;
+        }
+
+        @include responsive(450px) {
+            @include margin-vertical(0, 30px);
+            max-width: 400px;
+            min-height: 200px;
+        }
+
+        @include responsive(380px) {
+            margin-bottom: 60px;
+        }
+    }
+}
+
+.play-button {
+    max-width: 100px;
+    max-height: 100px;
+
+    @include responsive(600px) {
+        max-width: 50px;
+        max-height: 50px;
+    }
+}

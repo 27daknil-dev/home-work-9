@@ -1,0 +1,65 @@
+.navigation {
+    @include responsive(380px) {
+        display: none;
+    }
+
+    &__list {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+
+        @include responsive(380px) {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            padding-top: 30px;
+        }
+    }
+
+    &__item {
+        display: inline-block;
+        margin-right: 46px;
+
+        @include responsive(600px) {
+            margin-right: 20px;
+        }
+    }
+
+    &__link {
+        text-decoration: none;
+        text-transform: uppercase;
+        color: $navigation-link-color;
+        letter-spacing: 0.1em;
+
+        &:hover {
+            color: var(--accent-color);
+            text-shadow: 0 0 5px $color-shadow;
+        }
+
+        @include responsive(1160px) {
+            font-size: 20px;
+        }
+
+        @include responsive(600px) {
+            font-size: 15px;
+        }
+
+        @include responsive(450px) {
+            font-size: 12px;
+        }
+
+        @include responsive(400px) {
+            font-size: 10px;
+        }
+
+        @include responsive(380px) {
+            font-size: medium;
+        }
+    }
+
+    &__link .navigation__link--active {
+        color: $accent-color;
+        font-weight: 500;
+    }
+}
